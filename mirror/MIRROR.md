@@ -2,7 +2,7 @@
 
 - 上游仓库：https://github.com/YuanChu-Tec/HMTG_Archive
 - 镜像仓库：https://github.com/Xihuan520/HMTG_Archive
-- 归档生成时间：2026-12-31 20:48:27 UTC
+- 归档生成时间：2026-12-31 20:48:52 UTC
 - 上游默认分支：`main`
 - 上游 HEAD：`4f503e90f6f7da6d120362af503602593d398932`
 - 镜像归档 Release：https://github.com/Xihuan520/HMTG_Archive/releases/tag/mirror-archive-20270101-044359
@@ -50,3 +50,7 @@ git bundle verify <bundle-file>
 ## 许可证
 
 上游许可证：**GPL-3.0**；源码与历史的版权归属原作者，详见上游 `LICENSE`。
+
+## 最终镜像提交
+
+`e74cb8d43d875669942826fa7dee7efad32d8761`

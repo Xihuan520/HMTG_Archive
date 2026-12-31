@@ -14,9 +14,9 @@
   "external_urls": 48,
   "attachments_downloaded": 8,
   "attachment_failures": 0,
-  "generated_at": "2026-12-31T20:48:27.376170+00:00",
+  "generated_at": "2026-12-31T20:48:52.973989+00:00",
   "release_tag": "mirror-archive-20270101-044359",
   "release_url": "https://github.com/Xihuan520/HMTG_Archive/releases/tag/mirror-archive-20270101-044359",
   "failures": 0,
-  "final_target_sha": null
+  "final_target_sha": "e74cb8d43d875669942826fa7dee7efad32d8761"
 }
