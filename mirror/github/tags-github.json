@@ -1,0 +1,32 @@
+[
+  {
+    "name": "HMTG1.0.4",
+    "zipball_url": "https://api.github.com/repos/YuanChu-Tec/HMTG_Archive/zipball/refs/tags/HMTG1.0.4",
+    "tarball_url": "https://api.github.com/repos/YuanChu-Tec/HMTG_Archive/tarball/refs/tags/HMTG1.0.4",
+    "commit": {
+      "sha": "03d0fd0a1195a8ef6030a5c52629cea93a7554f9",
+      "url": "https://api.github.com/repos/YuanChu-Tec/HMTG_Archive/commits/03d0fd0a1195a8ef6030a5c52629cea93a7554f9"
+    },
+    "node_id": "REF_kwDOSmeDOrNyZWZzL3RhZ3MvSE1URzEuMC40"
+  },
+  {
+    "name": "HMTG1.0.3",
+    "zipball_url": "https://api.github.com/repos/YuanChu-Tec/HMTG_Archive/zipball/refs/tags/HMTG1.0.3",
+    "tarball_url": "https://api.github.com/repos/YuanChu-Tec/HMTG_Archive/tarball/refs/tags/HMTG1.0.3",
+    "commit": {
+      "sha": "03d0fd0a1195a8ef6030a5c52629cea93a7554f9",
+      "url": "https://api.github.com/repos/YuanChu-Tec/HMTG_Archive/commits/03d0fd0a1195a8ef6030a5c52629cea93a7554f9"
+    },
+    "node_id": "REF_kwDOSmeDOrNyZWZzL3RhZ3MvSE1URzEuMC4z"
+  },
+  {
+    "name": "HMTG1.0.2",
+    "zipball_url": "https://api.github.com/repos/YuanChu-Tec/HMTG_Archive/zipball/refs/tags/HMTG1.0.2",
+    "tarball_url": "https://api.github.com/repos/YuanChu-Tec/HMTG_Archive/tarball/refs/tags/HMTG1.0.2",
+    "commit": {
+      "sha": "03d0fd0a1195a8ef6030a5c52629cea93a7554f9",
+      "url": "https://api.github.com/repos/YuanChu-Tec/HMTG_Archive/commits/03d0fd0a1195a8ef6030a5c52629cea93a7554f9"
+    },
+    "node_id": "REF_kwDOSmeDOrNyZWZzL3RhZ3MvSE1URzEuMC4y"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "refs/archive/pr/1/head": "7d2eb4dbfc03a04cb4b5861655f7ac0fd878bf71",
+  "refs/heads/main": "4f503e90f6f7da6d120362af503602593d398932",
+  "refs/mirror-preserve/20270101-044359/heads_main": "4f503e90f6f7da6d120362af503602593d398932",
+  "refs/mirror-preserve/20270101-044359/tags_HMTG1.0.2": "03d0fd0a1195a8ef6030a5c52629cea93a7554f9",
+  "refs/mirror-preserve/20270101-044359/tags_HMTG1.0.3": "03d0fd0a1195a8ef6030a5c52629cea93a7554f9",
+  "refs/mirror-preserve/20270101-044359/tags_HMTG1.0.4": "03d0fd0a1195a8ef6030a5c52629cea93a7554f9",
+  "refs/remotes/origin/main": "4f503e90f6f7da6d120362af503602593d398932",
+  "refs/tags/HMTG1.0.2": "03d0fd0a1195a8ef6030a5c52629cea93a7554f9",
+  "refs/tags/HMTG1.0.3": "03d0fd0a1195a8ef6030a5c52629cea93a7554f9",
+  "refs/tags/HMTG1.0.4": "03d0fd0a1195a8ef6030a5c52629cea93a7554f9"
+}

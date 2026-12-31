@@ -1,0 +1,22 @@
+{
+  "upstream_default_branch": "main",
+  "upstream_description": "Telegram for HarmonyOS",
+  "upstream_license": "GPL-3.0",
+  "threads": 2,
+  "issues": 1,
+  "pull_requests": 1,
+  "forks": 2,
+  "upstream_commit": "4f503e90f6f7da6d120362af503602593d398932",
+  "commits": 17,
+  "branches": 1,
+  "tags": 3,
+  "pr_git_refs": 1,
+  "external_urls": 48,
+  "attachments_downloaded": 8,
+  "attachment_failures": 0,
+  "generated_at": "2026-12-31T20:48:27.376170+00:00",
+  "release_tag": "mirror-archive-20270101-044359",
+  "release_url": "https://github.com/Xihuan520/HMTG_Archive/releases/tag/mirror-archive-20270101-044359",
+  "failures": 0,
+  "final_target_sha": null
+}

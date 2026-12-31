@@ -1,0 +1,446 @@
+[
+  {
+    "url": "http://semver.org",
+    "sources": [
+      "entry/src/main/cpp/types/thirdparty/tdlib/include/google/protobuf/api.proto"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "semver.org"
+  },
+  {
+    "url": "http://www.joda.org/joda-time/apidocs/org/joda/time/format/ISODateTimeFormat.html#dateTime%2D%2D",
+    "sources": [
+      "entry/src/main/cpp/types/thirdparty/tdlib/include/google/protobuf/timestamp.proto"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "www.joda.org"
+  },
+  {
+    "url": "https://agc-storage-dra.cloud.huawei.asia",
+    "sources": [
+      "agconnect-services.json"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "agc-storage-dra.cloud.huawei.asia"
+  },
+  {
+    "url": "https://agc-storage-drcn.cloud.huawei.com.cn",
+    "sources": [
+      "agconnect-services.json"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "agc-storage-drcn.cloud.huawei.com.cn"
+  },
+  {
+    "url": "https://agc-storage-drcn.platform.dbankcloud.cn",
+    "sources": [
+      "agconnect-services.json"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "agc-storage-drcn.platform.dbankcloud.cn"
+  },
+  {
+    "url": "https://agc-storage-dre.cloud.huawei.eu",
+    "sources": [
+      "agconnect-services.json"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "agc-storage-dre.cloud.huawei.eu"
+  },
+  {
+    "url": "https://agc-storage-drru.cloud.huawei.ru",
+    "sources": [
+      "agconnect-services.json"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "agc-storage-drru.cloud.huawei.ru"
+  },
+  {
+    "url": "https://cloud.google.com/apis/design/glossary",
+    "sources": [
+      "entry/src/main/cpp/types/thirdparty/tdlib/include/google/protobuf/api.proto"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "cloud.google.com"
+  },
+  {
+    "url": "https://core.telegram.org/animated_stickers#technical-requirements",
+    "sources": [
+      "entry/src/main/ets/services/core/api/factory/tdlib-types.d.ts"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "core.telegram.org"
+  },
+  {
+    "url": "https://core.telegram.org/bots",
+    "sources": [
+      "entry/src/main/ets/services/core/api/factory/tdlib-types.d.ts"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "core.telegram.org"
+  },
+  {
+    "url": "https://core.telegram.org/bots#deep-linking",
+    "sources": [
+      "entry/src/main/ets/services/core/api/factory/tdlib-types.d.ts"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "core.telegram.org"
+  },
+  {
+    "url": "https://core.telegram.org/constructor/photoSize",
+    "sources": [
+      "entry/src/main/ets/services/core/api/factory/tdlib-types.d.ts"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "core.telegram.org"
+  },
+  {
+    "url": "https://core.telegram.org/tdlib/options",
+    "sources": [
+      "entry/src/main/ets/services/core/api/factory/tdlib-types.d.ts"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "core.telegram.org"
+  },
+  {
+    "url": "https://developer.android.com/google/play/integrity/classic",
+    "sources": [
+      "entry/src/main/ets/services/core/api/factory/tdlib-types.d.ts"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "developer.android.com"
+  },
+  {
+    "url": "https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/source-obfuscation",
+    "sources": [
+      "entry/obfuscation-rules.txt",
+      "storage_cache/obfuscation-rules.txt"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "developer.huawei.com"
+  },
+  {
+    "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toISOString",
+    "sources": [
+      "entry/src/main/cpp/types/thirdparty/tdlib/include/google/protobuf/timestamp.proto"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "developer.mozilla.org"
+  },
+  {
+    "url": "https://developers.google.com/identity/sms-retriever/",
+    "sources": [
+      "entry/src/main/ets/services/core/api/factory/tdlib-types.d.ts"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "developers.google.com"
+  },
+  {
+    "url": "https://developers.google.com/protocol-buffers/",
+    "sources": [
+      "entry/src/main/cpp/types/thirdparty/tdlib/include/google/protobuf/any.proto",
+      "entry/src/main/cpp/types/thirdparty/tdlib/include/google/protobuf/api.proto",
+      "entry/src/main/cpp/types/thirdparty/tdlib/include/google/protobuf/compiler/plugin.proto",
+      "entry/src/main/cpp/types/thirdparty/tdlib/include/google/protobuf/descriptor.proto",
+      "entry/src/main/cpp/types/thirdparty/tdlib/include/google/protobuf/duration.proto",
+      "entry/src/main/cpp/types/thirdparty/tdlib/include/google/protobuf/empty.proto",
+      "entry/src/main/cpp/types/thirdparty/tdlib/include/google/protobuf/field_mask.proto",
+      "entry/src/main/cpp/types/thirdparty/tdlib/include/google/protobuf/source_context.proto",
+      "entry/src/main/cpp/types/thirdparty/tdlib/include/google/protobuf/struct.proto",
+      "entry/src/main/cpp/types/thirdparty/tdlib/include/google/protobuf/timestamp.proto",
+      "entry/src/main/cpp/types/thirdparty/tdlib/include/google/protobuf/type.proto",
+      "entry/src/main/cpp/types/thirdparty/tdlib/include/google/protobuf/wrappers.proto"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "developers.google.com"
+  },
+  {
+    "url": "https://developers.google.com/protocol-buffers/docs/proto#options",
+    "sources": [
+      "entry/src/main/cpp/types/thirdparty/tdlib/include/google/protobuf/descriptor.proto"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "developers.google.com"
+  },
+  {
+    "url": "https://developers.google.com/time/smear",
+    "sources": [
+      "entry/src/main/cpp/types/thirdparty/tdlib/include/google/protobuf/timestamp.proto"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "developers.google.com"
+  },
+  {
+    "url": "https://docs.python.org/2/library/time.html#time.strftime",
+    "sources": [
+      "entry/src/main/cpp/types/thirdparty/tdlib/include/google/protobuf/timestamp.proto"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "docs.python.org"
+  },
+  {
+    "url": "https://fragment.com",
+    "sources": [
+      "entry/src/main/ets/services/core/api/factory/tdlib-types.d.ts"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "fragment.com"
+  },
+  {
+    "url": "https://fsf.org/",
+    "sources": [
+      "LICENSE.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "fsf.org"
+  },
+  {
+    "url": "https://github.com/Gramony-dev",
+    "sources": [
+      "README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/Nagram",
+    "sources": [
+      "README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/YuanChu-Tec/HMTG/issues",
+    "sources": [
+      "README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/YuanChu-Tec/HMTG_Archive/releases/download/HMTG1.0.2/HMTG1.0.2.hap",
+    "sources": [
+      "release:HMTG1.0.2:HMTG1.0.2.hap"
+    ],
+    "likely_asset": true,
+    "extension": ".hap",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/YuanChu-Tec/HMTG_Archive/releases/download/HMTG1.0.4/HMTG1.0.4.hap",
+    "sources": [
+      "release:HMTG1.0.4:HMTG1.0.4.hap"
+    ],
+    "likely_asset": true,
+    "extension": ".hap",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/Zitann/HarmonyOS-Haps",
+    "sources": [
+      "README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/Zitann/HarmonyOS-Haps/raw/refs/heads/main/assets/guide.pdf",
+    "sources": [
+      "README.md"
+    ],
+    "likely_asset": true,
+    "extension": ".pdf",
+    "host": "github.com"
+  },
+  {
+    "url": "https://github.com/likuai2010/auto-installer/releases/latest",
+    "sources": [
+      "README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "github.com"
+  },
+  {
+    "url": "https://my.telegram.org",
+    "sources": [
+      "entry/src/main/ets/services/core/api/factory/tdlib-types.d.ts"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "my.telegram.org"
+  },
+  {
+    "url": "https://ops-dra.agcstorage.link",
+    "sources": [
+      "agconnect-services.json"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "ops-dra.agcstorage.link"
+  },
+  {
+    "url": "https://ops-dre.agcstorage.link",
+    "sources": [
+      "agconnect-services.json"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "ops-dre.agcstorage.link"
+  },
+  {
+    "url": "https://registry.npmmirror.com/pinyin4js/-/pinyin4js-1.3.18.tgz",
+    "sources": [
+      "package-lock.json"
+    ],
+    "likely_asset": true,
+    "extension": ".tgz",
+    "host": "registry.npmmirror.com"
+  },
+  {
+    "url": "https://search-drcn.cloud.huawei.com",
+    "sources": [
+      "agconnect-services.json"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "search-drcn.cloud.huawei.com"
+  },
+  {
+    "url": "https://t.me",
+    "sources": [
+      "entry/src/main/ets/services/core/api/factory/tdlib-types.d.ts"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "t.me"
+  },
+  {
+    "url": "https://t.me/",
+    "sources": [
+      "entry/src/main/ets/services/core/api/factory/tdlib-types.d.ts"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "t.me"
+  },
+  {
+    "url": "https://t.me/BotFather?start=deletebot",
+    "sources": [
+      "entry/src/main/ets/services/core/api/factory/tdlib-types.d.ts"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "t.me"
+  },
+  {
+    "url": "https://t.me/HMTGchannel",
+    "sources": [
+      "README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "t.me"
+  },
+  {
+    "url": "https://t.me/HMTGchat",
+    "sources": [
+      "README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "t.me"
+  },
+  {
+    "url": "https://telegram.org/privacy-tpa",
+    "sources": [
+      "entry/src/main/ets/services/core/api/factory/tdlib-types.d.ts"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "telegram.org"
+  },
+  {
+    "url": "https://www.bilibili.com/video/BV1hkZ7YnEMd/",
+    "sources": [
+      "README.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "www.bilibili.com"
+  },
+  {
+    "url": "https://www.gnu.org/licenses/",
+    "sources": [
+      "LICENSE.md"
+    ],
+    "likely_asset": false,
+    "extension": "",
+    "host": "www.gnu.org"
+  },
+  {
+    "url": "https://www.gnu.org/licenses/why-not-lgpl.html",
+    "sources": [
+      "LICENSE.md"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "www.gnu.org"
+  },
+  {
+    "url": "https://www.harmonyos.com/resource/image/release2/home/harmonyOS_logo.png",
+    "sources": [
+      "README.md"
+    ],
+    "likely_asset": true,
+    "extension": ".png",
+    "host": "www.harmonyos.com"
+  },
+  {
+    "url": "https://www.ietf.org/rfc/rfc3339.txt",
+    "sources": [
+      "entry/src/main/cpp/types/thirdparty/tdlib/include/google/protobuf/timestamp.proto"
+    ],
+    "likely_asset": true,
+    "extension": ".txt",
+    "host": "www.ietf.org"
+  },
+  {
+    "url": "https://www.unicode.org/cldr/charts/latest/supplemental/language_plural_rules.html",
+    "sources": [
+      "entry/src/main/ets/services/core/api/factory/tdlib-types.d.ts"
+    ],
+    "likely_asset": false,
+    "extension": ".html",
+    "host": "www.unicode.org"
+  }
+]

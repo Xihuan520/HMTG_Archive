@@ -1,0 +1,6 @@
+# Large release/package binaries are preserved in metadata tarballs and GitHub Release assets, not Git blobs.
+/attachments/8475c8a9a26bab83.hap
+/attachments/9f08c0e26c1c4b37.hap
+/attachments/b44b1c586d1fdaa6.tgz
+/attachments/releases/HMTG1.0.2/HMTG1.0.2.hap
+/attachments/releases/HMTG1.0.4/HMTG1.0.4.hap

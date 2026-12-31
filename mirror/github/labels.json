@@ -1,0 +1,101 @@
+[
+  {
+    "id": 11039689592,
+    "node_id": "LA_kwDOSmeDOs8AAAACkgRLeA",
+    "url": "https://api.github.com/repos/YuanChu-Tec/HMTG_Archive/labels/bug",
+    "name": "bug",
+    "color": "d73a4a",
+    "default": true,
+    "description": "Something isn't working",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 11039689601,
+    "node_id": "LA_kwDOSmeDOs8AAAACkgRLgQ",
+    "url": "https://api.github.com/repos/YuanChu-Tec/HMTG_Archive/labels/documentation",
+    "name": "documentation",
+    "color": "0075ca",
+    "default": true,
+    "description": "Improvements or additions to documentation",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 11039689607,
+    "node_id": "LA_kwDOSmeDOs8AAAACkgRLhw",
+    "url": "https://api.github.com/repos/YuanChu-Tec/HMTG_Archive/labels/duplicate",
+    "name": "duplicate",
+    "color": "cfd3d7",
+    "default": true,
+    "description": "This issue or pull request already exists",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 11039689620,
+    "node_id": "LA_kwDOSmeDOs8AAAACkgRLlA",
+    "url": "https://api.github.com/repos/YuanChu-Tec/HMTG_Archive/labels/enhancement",
+    "name": "enhancement",
+    "color": "a2eeef",
+    "default": true,
+    "description": "New feature or request",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 11039689633,
+    "node_id": "LA_kwDOSmeDOs8AAAACkgRLoQ",
+    "url": "https://api.github.com/repos/YuanChu-Tec/HMTG_Archive/labels/good%20first%20issue",
+    "name": "good first issue",
+    "color": "7057ff",
+    "default": true,
+    "description": "Good for newcomers",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 11039689627,
+    "node_id": "LA_kwDOSmeDOs8AAAACkgRLmw",
+    "url": "https://api.github.com/repos/YuanChu-Tec/HMTG_Archive/labels/help%20wanted",
+    "name": "help wanted",
+    "color": "008672",
+    "default": true,
+    "description": "Extra attention is needed",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 11039689643,
+    "node_id": "LA_kwDOSmeDOs8AAAACkgRLqw",
+    "url": "https://api.github.com/repos/YuanChu-Tec/HMTG_Archive/labels/invalid",
+    "name": "invalid",
+    "color": "e4e669",
+    "default": true,
+    "description": "This doesn't seem right",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 11039689651,
+    "node_id": "LA_kwDOSmeDOs8AAAACkgRLsw",
+    "url": "https://api.github.com/repos/YuanChu-Tec/HMTG_Archive/labels/question",
+    "name": "question",
+    "color": "d876e3",
+    "default": true,
+    "description": "Further information is requested",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 11039689658,
+    "node_id": "LA_kwDOSmeDOs8AAAACkgRLug",
+    "url": "https://api.github.com/repos/YuanChu-Tec/HMTG_Archive/labels/wontfix",
+    "name": "wontfix",
+    "color": "ffffff",
+    "default": true,
+    "description": "This will not be worked on",
+    "archived_at": null,
+    "archived_by": null
+  }
+]
