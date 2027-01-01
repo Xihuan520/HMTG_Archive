@@ -1,0 +1,32 @@
+{
+  "generated_at": "2027-01-01T01:26:09.402331+00:00",
+  "target": "Xihuan520/HMTG_Archive",
+  "branch": "main",
+  "release_tag": "mirror-archive-20270101-044359",
+  "release_url": "https://github.com/Xihuan520/HMTG_Archive/releases/tag/mirror-archive-20270101-044359",
+  "evidence_directory": "mirror/final-reports/20270101-HMTG/",
+  "archive": {
+    "name": "HMTG_Archive-final-evidence-20270101.tar.gz",
+    "size": 37124,
+    "sha256": "b335476bda6b5199660f7c0d7df6e63e2d53ef6e4ec41ec82a47bc456daa5982",
+    "checksum_file": "HMTG_Archive-final-evidence-20270101.sha256",
+    "checksum_content": "b335476bda6b5199660f7c0d7df6e63e2d53ef6e4ec41ec82a47bc456daa5982  /home/user/HMTG_Archive-mirror-20261231-203927Z/archive/HMTG_Archive-final-evidence-20270101.tar.gz"
+  },
+  "uploaded_assets": [
+    {
+      "browser_download_url": "https://github.com/Xihuan520/HMTG_Archive/releases/download/mirror-archive-20270101-044359/HMTG_Archive-final-evidence-20270101.sha256",
+      "id": 981165253,
+      "name": "HMTG_Archive-final-evidence-20270101.sha256",
+      "size": 166,
+      "state": "uploaded"
+    },
+    {
+      "browser_download_url": "https://github.com/Xihuan520/HMTG_Archive/releases/download/mirror-archive-20270101-044359/HMTG_Archive-final-evidence-20270101.tar.gz",
+      "id": 981165256,
+      "name": "HMTG_Archive-final-evidence-20270101.tar.gz",
+      "size": 37124,
+      "state": "uploaded"
+    }
+  ],
+  "note": "This receipt was generated after the first evidence commit. The final report update and this receipt are committed separately."
+}

@@ -99,3 +99,13 @@
 - 历史警告复核脚本：
   - `/home/user/mirror-automation/close_legacy_warnings.py`
   - `/home/user/mirror-automation/recover_netpulse_actions_logs.py`
+
+## 5. 追加 GitHub 归档
+
+最终报告、46 个证据文件、自动化脚本、运行日志、校验和与 v1.0.3 补查记录已提交到目标仓库 `main`：
+
+- 追加提交：`6585a771019fe4971d81df1a24a733d5d18eb854`
+- 提交目录：`mirror/final-reports/20270101-HMTG/`
+- 证据压缩包：`HMTG_Archive-final-evidence-20270101.tar.gz`（37,124 字节）
+- 压缩包校验文件：`HMTG_Archive-final-evidence-20270101.sha256`
+- 上述文件已上传至原 Release，Release 资产总数为 30。
