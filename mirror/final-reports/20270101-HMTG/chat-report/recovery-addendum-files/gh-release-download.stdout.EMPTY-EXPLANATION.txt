@@ -1,0 +1,5 @@
+原始文件 `gh-release-download.stdout` 为 0 字节。`gh release download HMTG1.0.3` 在输出下载内容前失败，因此标准输出没有任何数据。
+
+GitHub Release API 不接受 0 字节附件，上传时返回 `HTTP 400: Bad Content-Length`。本文件只是对该情况的说明，不是伪造的下载输出；原始 0 字节文件仍保留在本地同目录。
+
+错误信息见 `gh-release-download.stderr`，退出码见 `gh-release-download.rc`。

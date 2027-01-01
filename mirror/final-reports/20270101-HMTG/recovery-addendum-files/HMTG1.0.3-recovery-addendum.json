@@ -1,0 +1,84 @@
+{
+  "generated_at": "2026-12-31T20:59:46Z",
+  "note": "Additional direct filename probes and authoritative release metadata. A 404 is expected when GitHub has no uploaded asset; it is not proof that a third-party copy never existed.",
+  "release_api": {
+    "id": 328627750,
+    "tag_name": "HMTG1.0.3",
+    "name": "HMTG v1.0.3",
+    "draft": false,
+    "prerelease": false,
+    "assets": [],
+    "html_url": "https://github.com/YuanChu-Tec/HMTG_Archive/releases/tag/HMTG1.0.3"
+  },
+  "expanded_page_returncode": 0,
+  "expanded_page_size": 4537,
+  "expanded_page_has_hap": false,
+  "candidate_checks": [
+    {
+      "name": "HMTG1.0.3.hap",
+      "url": "https://github.com/YuanChu-Tec/HMTG_Archive/releases/download/HMTG1.0.3/HMTG1.0.3.hap",
+      "http": "404\thttps://github.com/YuanChu-Tec/HMTG_Archive/releases/download/HMTG1.0.3/HMTG1.0.3.hap\t0",
+      "stderr": ""
+    },
+    {
+      "name": "HMTG1.0.3.apk",
+      "url": "https://github.com/YuanChu-Tec/HMTG_Archive/releases/download/HMTG1.0.3/HMTG1.0.3.apk",
+      "http": "404\thttps://github.com/YuanChu-Tec/HMTG_Archive/releases/download/HMTG1.0.3/HMTG1.0.3.apk\t0",
+      "stderr": ""
+    },
+    {
+      "name": "HMTG1.0.3.zip",
+      "url": "https://github.com/YuanChu-Tec/HMTG_Archive/releases/download/HMTG1.0.3/HMTG1.0.3.zip",
+      "http": "404\thttps://github.com/YuanChu-Tec/HMTG_Archive/releases/download/HMTG1.0.3/HMTG1.0.3.zip\t0",
+      "stderr": ""
+    },
+    {
+      "name": "HMTG_Archive-HMTG1.0.3.hap",
+      "url": "https://github.com/YuanChu-Tec/HMTG_Archive/releases/download/HMTG1.0.3/HMTG_Archive-HMTG1.0.3.hap",
+      "http": "404\thttps://github.com/YuanChu-Tec/HMTG_Archive/releases/download/HMTG1.0.3/HMTG_Archive-HMTG1.0.3.hap\t0",
+      "stderr": ""
+    },
+    {
+      "name": "HMTG_Archive_HMTG1.0.3.hap",
+      "url": "https://github.com/YuanChu-Tec/HMTG_Archive/releases/download/HMTG1.0.3/HMTG_Archive_HMTG1.0.3.hap",
+      "http": "404\thttps://github.com/YuanChu-Tec/HMTG_Archive/releases/download/HMTG1.0.3/HMTG_Archive_HMTG1.0.3.hap\t0",
+      "stderr": ""
+    },
+    {
+      "name": "HMTG_Archive-v1.0.3.hap",
+      "url": "https://github.com/YuanChu-Tec/HMTG_Archive/releases/download/HMTG1.0.3/HMTG_Archive-v1.0.3.hap",
+      "http": "404\thttps://github.com/YuanChu-Tec/HMTG_Archive/releases/download/HMTG1.0.3/HMTG_Archive-v1.0.3.hap\t0",
+      "stderr": ""
+    },
+    {
+      "name": "HMTG-v1.0.3.hap",
+      "url": "https://github.com/YuanChu-Tec/HMTG_Archive/releases/download/HMTG1.0.3/HMTG-v1.0.3.hap",
+      "http": "404\thttps://github.com/YuanChu-Tec/HMTG_Archive/releases/download/HMTG1.0.3/HMTG-v1.0.3.hap\t0",
+      "stderr": ""
+    },
+    {
+      "name": "HMTG_v1.0.3.hap",
+      "url": "https://github.com/YuanChu-Tec/HMTG_Archive/releases/download/HMTG1.0.3/HMTG_v1.0.3.hap",
+      "http": "404\thttps://github.com/YuanChu-Tec/HMTG_Archive/releases/download/HMTG1.0.3/HMTG_v1.0.3.hap\t0",
+      "stderr": ""
+    },
+    {
+      "name": "HMTG1.0.3-release.hap",
+      "url": "https://github.com/YuanChu-Tec/HMTG_Archive/releases/download/HMTG1.0.3/HMTG1.0.3-release.hap",
+      "http": "404\thttps://github.com/YuanChu-Tec/HMTG_Archive/releases/download/HMTG1.0.3/HMTG1.0.3-release.hap\t0",
+      "stderr": ""
+    },
+    {
+      "name": "app-release.hap",
+      "url": "https://github.com/YuanChu-Tec/HMTG_Archive/releases/download/HMTG1.0.3/app-release.hap",
+      "http": "404\thttps://github.com/YuanChu-Tec/HMTG_Archive/releases/download/HMTG1.0.3/app-release.hap\t0",
+      "stderr": ""
+    },
+    {
+      "name": "entry-default-signed.hap",
+      "url": "https://github.com/YuanChu-Tec/HMTG_Archive/releases/download/HMTG1.0.3/entry-default-signed.hap",
+      "http": "404\thttps://github.com/YuanChu-Tec/HMTG_Archive/releases/download/HMTG1.0.3/entry-default-signed.hap\t0",
+      "stderr": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "tag": "HMTG1.0.2",
+    "name": "HMTG1.0.2.hap",
+    "path": "/home/user/HMTG_Archive-mirror-20261231-203927Z/supplemental-assets/original-release-assets/HMTG1.0.2/HMTG1.0.2.hap",
+    "size": 89626286,
+    "sha256": "2a38bfb0c26bc9ab6d4a382bb4a717d78a83a2820369bbba2654157c81fd26d8"
+  },
+  {
+    "tag": "HMTG1.0.4",
+    "name": "HMTG1.0.4.hap",
+    "path": "/home/user/HMTG_Archive-mirror-20261231-203927Z/supplemental-assets/original-release-assets/HMTG1.0.4/HMTG1.0.4.hap",
+    "size": 103956935,
+    "sha256": "9b8c4f1b1d906a04baa26ce2f50aaf47550718be6c174eefb27b4ecce95844b7"
+  }
+]

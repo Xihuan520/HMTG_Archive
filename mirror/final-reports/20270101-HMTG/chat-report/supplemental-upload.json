@@ -1,0 +1,77 @@
+{
+  "release_tag": "mirror-archive-20270101-044359",
+  "uploaded": [
+    {
+      "name": "SUPPLEMENTAL-SHA256SUMS.txt",
+      "size": 1097,
+      "sha256": "51cf5ac88c310b58dfb5fb6d7e8cacf0c03d1bc5cbb568bee1d1f0728a05b89b",
+      "upload_stdout": ""
+    },
+    {
+      "name": "HMTG1.0.2.hap",
+      "size": 89626286,
+      "sha256": "2a38bfb0c26bc9ab6d4a382bb4a717d78a83a2820369bbba2654157c81fd26d8",
+      "upload_stdout": ""
+    },
+    {
+      "name": "HMTG1.0.4.hap",
+      "size": 103956935,
+      "sha256": "9b8c4f1b1d906a04baa26ce2f50aaf47550718be6c174eefb27b4ecce95844b7",
+      "upload_stdout": ""
+    },
+    {
+      "name": "HMTG_Archive-HMTG1.0.4-03d0fd0a1195.tar.gz",
+      "size": 13698970,
+      "sha256": "a8f1527b6ab0c042be49bab0f75e0406d25c7d9c1c49f26f42eb1af61fa60b92",
+      "upload_stdout": ""
+    },
+    {
+      "name": "HMTG_Archive-git-lfs-objects.tar.gz",
+      "size": 537710477,
+      "sha256": "9893631dfd8e88ae3a11049bbb4107a3d0bdc4ade2ffcad0c21c922017d3ac7c",
+      "upload_stdout": ""
+    },
+    {
+      "name": "git-lfs-manifest.json",
+      "size": 432,
+      "sha256": "307eff356fcaebd9f9bbb92e2a92f70fdd077220ce42def8dd3b25e438b96789",
+      "upload_stdout": ""
+    },
+    {
+      "name": "git-lfs-files.txt",
+      "size": 72451,
+      "sha256": "551ee2c89882bb437d78d569ed430740a919997d9c8cee2df50e78cea528d2d4",
+      "upload_stdout": ""
+    },
+    {
+      "name": "tag-source-archives.json",
+      "size": 658,
+      "sha256": "74ecbbec360d2102b66229d8bd96123e97274048d65587a28f0b02d7674897dd",
+      "upload_stdout": ""
+    },
+    {
+      "name": "missing-assets-recovery.json",
+      "size": 2645,
+      "sha256": "66312099f96b1c1196de06b10e2c11034d7010012cd7d746b97530e014205efc",
+      "upload_stdout": ""
+    },
+    {
+      "name": "original-release-assets.json",
+      "size": 595,
+      "sha256": "d10fdf8378952410075deabb86f77dcd3c84d8f49c6395451bf28cd236482d6d",
+      "upload_stdout": ""
+    },
+    {
+      "name": "RESTORE-LFS-OBJECTS.sh",
+      "size": 375,
+      "sha256": "5cfa30b609010decb1f21d1297e1cfed5e2016e5953d988e86b128b6602df8c9",
+      "upload_stdout": ""
+    },
+    {
+      "name": "SUPPLEMENTAL-RELEASE-NOTES.md",
+      "size": 737,
+      "sha256": "e88e356ec4ce4af5f62203794e40c726540c0d686d23e1fac7f129f07637fbb5",
+      "upload_stdout": ""
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "status": "complete",
+  "generated_at": "2026-12-31T20:52:20.418592+00:00",
+  "upstream": "YuanChu-Tec/HMTG_Archive",
+  "target": "Xihuan520/HMTG_Archive",
+  "run_dir": "/home/user/HMTG_Archive-mirror-20261231-203927Z",
+  "release_tag": "mirror-archive-20270101-044359",
+  "release_url": "https://github.com/Xihuan520/HMTG_Archive/releases/tag/mirror-archive-20270101-044359",
+  "upstream_sha": "4f503e90f6f7da6d120362af503602593d398932",
+  "target_sha": "72340adc62272be309f3bf03374b918f3ddff3dc",
+  "default_branch": "main",
+  "counts": {
+    "upstream_default_branch": "main",
+    "upstream_description": "Telegram for HarmonyOS",
+    "upstream_license": "GPL-3.0",
+    "threads": 2,
+    "issues": 1,
+    "pull_requests": 1,
+    "forks": 2,
+    "upstream_commit": "4f503e90f6f7da6d120362af503602593d398932",
+    "commits": 17,
+    "branches": 1,
+    "tags": 3,
+    "pr_git_refs": 1,
+    "external_urls": 48,
+    "attachments_downloaded": 8,
+    "attachment_failures": 0
+  },
+  "refs": {
+    "compared": 5,
+    "mismatches": [],
+    "remote_count": 6,
+    "local_count": 11
+  },
+  "ancestor_preserved": true,
+  "bundle_verify": {
+    "returncode": 0,
+    "stdout": "The bundle contains these 11 refs:\n7d2eb4dbfc03a04cb4b5861655f7ac0fd878bf71 refs/archive/pr/1/head\n72340adc62272be309f3bf03374b918f3ddff3dc refs/heads/main\n4f503e90f6f7da6d120362af503602593d398932 refs/mirror-preserve/20270101-044359/heads_main\n03d0fd0a1195a8ef6030a5c52629cea93a7554f9 refs/mirror-preserve/20270101-044359/tags_HMTG1.0.2\n03d0fd0a1195a8ef6030a5c52629cea93a7554f9 refs/mirror-preserve/20270101-044359/tags_HMTG1.0.3\n03d0fd0a1195a8ef6030a5c52629cea93a7554f9 refs/mirror-preserve/20270101-044359/tags_HMTG1.0.4\n4f503e90f6f7da6d120362af503602593d398932 refs/remotes/origin/main\n72340adc62272be309f3bf03374b918f3ddff3dc refs/remotes/target/main\n03d0fd0a1195a8ef6030a5c52629cea93a7554f9 refs/tags/HMTG1.0.2\n03d0fd0a1195a8ef6030a5c52629cea93a7554f9 refs/tags/HMTG1.0.3\n03d0fd0a1195a8ef6030a5c52629cea93a7554f9 refs/tags/HMTG1.0.4\nThe bundle records a complete history.\n",
+    "stderr": "/home/user/HMTG_Archive-mirror-20261231-203927Z/archive/HMTG_Archive-all-refs-20270101-044359.bundle is okay\n"
+  },
+  "checksum_verify": {
+    "returncode": 0,
+    "stdout": "HMTG_Archive-all-refs-20270101-044359.bundle: OK\nHMTG_Archive-github-metadata-20270101-044359.tar.gz: OK\nHMTG_Archive-source-72340adc6227-20270101-044359.tar.gz: OK\nMIRROR.md: OK\nhmtg_full_github_mirror.py: OK\n",
+    "stderr": ""
+  },
+  "release": {
+    "release_id": 505823316,
+    "release_url": "https://github.com/Xihuan520/HMTG_Archive/releases/tag/mirror-archive-20270101-044359",
+    "uploaded": [
+      {
+        "name": "HMTG_Archive-source-72340adc6227-20270101-044359.tar.gz",
+        "size": 220102507,
+        "sha256": "90c4db4b84dbfe4e44229e463c3055388d8dbce7144ca417036f55aa023a71ca"
+      },
+      {
+        "name": "HMTG_Archive-github-metadata-20270101-044359.tar.gz",
+        "size": 130291865,
+        "sha256": "4e420e56781abfc187e803d6405eb26b9dc66c6135652b87dbf3bbe2cdab17d1"
+      },
+      {
+        "name": "HMTG_Archive-all-refs-20270101-044359.bundle",
+        "size": 102620307,
+        "sha256": "840e75ba00aba0a99ffc03338f4e281063f13eb548347ffbdefb228579a7b798"
+      },
+      {
+        "name": "MIRROR.md",
+        "size": 2335,
+        "sha256": "ce459fb3b36d546a5a977107d89e30f016f7dcd2af28a551f875360b9979d322"
+      },
+      {
+        "name": "hmtg_full_github_mirror.py",
+        "size": 57580,
+        "sha256": "711de61a0d6901fc293eabbd31cb970cd2ad7e41a600d4157768660a5f9c9402"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 520,
+        "sha256": "57aec239afdda11c04144f7d3562267dd77f0a2426145868c55bb3faac41bb47"
+      }
+    ],
+    "remote_assets": [
+      {
+        "id": 980163909,
+        "name": "HMTG_Archive-all-refs-20270101-044359.bundle",
+        "size": 102620307,
+        "download_url": "https://github.com/Xihuan520/HMTG_Archive/releases/download/mirror-archive-20270101-044359/HMTG_Archive-all-refs-20270101-044359.bundle"
+      },
+      {
+        "id": 980162480,
+        "name": "HMTG_Archive-github-metadata-20270101-044359.tar.gz",
+        "size": 130291865,
+        "download_url": "https://github.com/Xihuan520/HMTG_Archive/releases/download/mirror-archive-20270101-044359/HMTG_Archive-github-metadata-20270101-044359.tar.gz"
+      },
+      {
+        "id": 980160590,
+        "name": "HMTG_Archive-source-72340adc6227-20270101-044359.tar.gz",
+        "size": 220102507,
+        "download_url": "https://github.com/Xihuan520/HMTG_Archive/releases/download/mirror-archive-20270101-044359/HMTG_Archive-source-72340adc6227-20270101-044359.tar.gz"
+      },
+      {
+        "id": 980165368,
+        "name": "hmtg_full_github_mirror.py",
+        "size": 57580,
+        "download_url": "https://github.com/Xihuan520/HMTG_Archive/releases/download/mirror-archive-20270101-044359/hmtg_full_github_mirror.py"
+      },
+      {
+        "id": 980165293,
+        "name": "MIRROR.md",
+        "size": 2335,
+        "download_url": "https://github.com/Xihuan520/HMTG_Archive/releases/download/mirror-archive-20270101-044359/MIRROR.md"
+      },
+      {
+        "id": 980165486,
+        "name": "SHA256SUMS.txt",
+        "size": 520,
+        "download_url": "https://github.com/Xihuan520/HMTG_Archive/releases/download/mirror-archive-20270101-044359/SHA256SUMS.txt"
+      }
+    ]
+  },
+  "missing_release_assets": [],
+  "failures": []
+}

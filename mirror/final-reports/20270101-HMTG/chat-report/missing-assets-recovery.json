@@ -1,0 +1,86 @@
+{
+  "generated_at": "2026-12-31T20:56:31.364854+00:00",
+  "upstream": "YuanChu-Tec/HMTG_Archive",
+  "release_asset_audit": [
+    {
+      "tag": "HMTG1.0.4",
+      "release_id": 328628770,
+      "release_name": "HMTG v1.0.4",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "HMTG1.0.4.hap",
+          "id": 428993078,
+          "size": 103956935,
+          "state": "uploaded",
+          "download_count": 1597,
+          "browser_download_url": "https://github.com/YuanChu-Tec/HMTG_Archive/releases/download/HMTG1.0.4/HMTG1.0.4.hap"
+        }
+      ]
+    },
+    {
+      "tag": "HMTG1.0.3",
+      "release_id": 328627750,
+      "release_name": "HMTG v1.0.3",
+      "draft": false,
+      "prerelease": false,
+      "assets": []
+    },
+    {
+      "tag": "HMTG1.0.2",
+      "release_id": 328625668,
+      "release_name": "HMTG v1.0.2",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "HMTG1.0.2.hap",
+          "id": 428979030,
+          "size": 89626286,
+          "state": "uploaded",
+          "download_count": 17,
+          "browser_download_url": "https://github.com/YuanChu-Tec/HMTG_Archive/releases/download/HMTG1.0.2/HMTG1.0.2.hap"
+        }
+      ]
+    }
+  ],
+  "fork_release_checks": [
+    {
+      "fork": "Stephanenater/HMTG",
+      "releases": []
+    },
+    {
+      "fork": "Aaron-Huang1937/HMTG",
+      "releases": []
+    }
+  ],
+  "candidate_url_checks": [
+    {
+      "tag": "HMTG1.0.3",
+      "url": "https://github.com/YuanChu-Tec/HMTG_Archive/releases/download/HMTG1.0.3/HMTG_ArchiveHMTG1.0.3.hap",
+      "http": "404\thttps://github.com/YuanChu-Tec/HMTG_Archive/releases/download/HMTG1.0.3/HMTG_ArchiveHMTG1.0.3.hap\t0",
+      "stderr": ""
+    }
+  ],
+  "code_search": {
+    "returncode": 1,
+    "stdout": "{\n  \"message\": \"Not Found\",\n  \"documentation_url\": \"https://docs.github.com/rest\",\n  \"status\": \"404\"\n}",
+    "stderr": "gh: Not Found (HTTP 404)\n"
+  },
+  "conclusion": "Official GitHub Releases for the listed tags have no binary asset. The tag source archives and Git history are preserved; if an external copy is later verified, place it in recovered-assets/ and rerun this finalizer. No unrelated or unverified binary was substituted.",
+  "all_tags_point_to_same_commit": true,
+  "tag_commits": {
+    "HMTG1.0.2": "03d0fd0a1195a8ef6030a5c52629cea93a7554f9",
+    "HMTG1.0.3": "03d0fd0a1195a8ef6030a5c52629cea93a7554f9",
+    "HMTG1.0.4": "03d0fd0a1195a8ef6030a5c52629cea93a7554f9"
+  },
+  "missing_asset_tags": [
+    "HMTG1.0.3"
+  ],
+  "same_commit_tags": [
+    "HMTG1.0.2",
+    "HMTG1.0.3",
+    "HMTG1.0.4"
+  ]
+}

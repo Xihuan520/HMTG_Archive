@@ -1,0 +1,21 @@
+[
+  {
+    "commit": "03d0fd0a1195a8ef6030a5c52629cea93a7554f9",
+    "tags": [
+      "HMTG1.0.2",
+      "HMTG1.0.3",
+      "HMTG1.0.4"
+    ],
+    "canonical_tag": "HMTG1.0.4",
+    "url": "https://api.github.com/repos/YuanChu-Tec/HMTG_Archive/tarball/HMTG1.0.4",
+    "downloaded_for": "HMTG1.0.4",
+    "duplicate_tag_archives_skipped": [
+      "HMTG1.0.2",
+      "HMTG1.0.3"
+    ],
+    "status": "cached",
+    "path": "/home/user/HMTG_Archive-mirror-20261231-203927Z/supplemental-assets/tag-source-archives/HMTG_Archive-HMTG1.0.4-03d0fd0a1195.tar.gz",
+    "size": 13698970,
+    "sha256": "a8f1527b6ab0c042be49bab0f75e0406d25c7d9c1c49f26f42eb1af61fa60b92"
+  }
+]

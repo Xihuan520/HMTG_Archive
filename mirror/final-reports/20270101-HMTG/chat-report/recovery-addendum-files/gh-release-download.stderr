@@ -1,0 +1,9 @@
+unknown flag: --clobber
+
+Usage:  gh release download [<tag>] [flags]
+
+Flags:
+  -A, --archive format        Download the source code archive in the specified format (zip or tar.gz)
+  -D, --dir string            The directory to download files into (default ".")
+  -p, --pattern stringArray   Download only assets that match a glob pattern
+  

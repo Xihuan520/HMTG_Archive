@@ -1,0 +1,10 @@
+{
+  "available": true,
+  "ls_files_returncode": 0,
+  "ls_files_stderr": "",
+  "file_count": 780,
+  "archive": "/home/user/HMTG_Archive-mirror-20261231-203927Z/supplemental-assets/HMTG_Archive-git-lfs-objects.tar.gz",
+  "restore_script": "/home/user/HMTG_Archive-mirror-20261231-203927Z/supplemental-assets/RESTORE-LFS-OBJECTS.sh",
+  "size": 537710477,
+  "sha256": "9893631dfd8e88ae3a11049bbb4107a3d0bdc4ade2ffcad0c21c922017d3ac7c"
+}
